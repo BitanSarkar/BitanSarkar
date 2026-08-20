@@ -1,7 +1,7 @@
 # Bitan Sarkar — Software Engineer
 
 > SDE-I @ Publicis Sapient · AWS Certified · IIT Bhubaneswar (ECE, 2021)  
-> GitHub: [BitanSarkar](https://github.com/BitanSarkar) · LeetCode: [@bitanSarkar1997](https://leetcode.com/u/bitanSarkar1997)
+> Website: **[bitsar.net](https://bitsar.net)** · GitHub: [BitanSarkar](https://github.com/BitanSarkar) · LeetCode: [@bitanSarkar1997](https://leetcode.com/u/bitanSarkar1997)
 
 ---
 
@@ -98,6 +98,16 @@
 - Six tailored resume versions targeting different FAANG roles
 - Building positioning as: *"Systems Engineer specialized in infrastructure for AI/ML systems"*
 - Active on **LeetCode** for DSA, writing on **Medium** for technical content
+
+---
+
+## 🌐 [bitsar.net](https://bitsar.net)
+
+My site — engineering writing, projects, and a kit of developer tools that run entirely in the browser.
+
+- **[Blog](https://bitsar.net/blog/)** — JVM internals, virtual-thread pinning, Redis Cluster port-forwarding, RAG pipelines from scratch
+- **[Devtools](https://bitsar.net/devtools/)** — JWT decoder/signer with JWKS, SAML decoder with X.509 inspection, hash & HMAC, JSON/XML formatters with JSONPath and XPath, UUID/ULID generator, QR generator, HTTP client. Nothing you paste leaves your browser.
+- **[Projects](https://bitsar.net/projects/)** · **[Resume](https://bitsar.net/resume/)**
 
 ---
 
