@@ -1,6 +1,6 @@
 # Bitan Sarkar — Software Engineer
 
-> SDE-I @ Publicis Sapient · AWS Certified · IIT Bhubaneswar (ECE, 2021)  
+> SDE-II @ Publicis Sapient · AWS Certified · IIT Bhubaneswar (ECE, 2021)  
 > Website: **[bitsar.net](https://bitsar.net)** · GitHub: [BitanSarkar](https://github.com/BitanSarkar) · LeetCode: [@bitanSarkar1997](https://leetcode.com/u/bitanSarkar1997)
 
 ---
